@@ -1,0 +1,10 @@
+{
+  "metadata": {
+    "source": "placeholder",
+    "createdAt": null,
+    "notes": "Run scripts/train_token_weights.py with your CSV to regenerate."
+  },
+  "positive": [],
+  "negative": [],
+  "neutral": []
+}
